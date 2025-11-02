@@ -1,0 +1,161 @@
+/* === Basic Setup === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #89f7fe, #66a6ff);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: background 0.3s ease;
+}
+
+/* === Container === */
+.container {
+  background: #fff;
+  width: 350px;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+header h1 {
+  font-size: 1.5rem;
+  color: #333;
+}
+
+#date {
+  color: #666;
+  font-size: 0.9rem;
+  margin-top: 5px;
+}
+
+#mode-toggle {
+  margin-top: 10px;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  background: #66a6ff;
+  color: #fff;
+  transition: 0.3s;
+}
+
+#mode-toggle:hover {
+  background: #5089ff;
+}
+
+/* === Input Section === */
+.input-section {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+#task-input {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  outline: none;
+}
+
+#add-task {
+  padding: 8px 15px;
+  background: #66a6ff;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#add-task:hover {
+  background: #5089ff;
+}
+
+/* === Search Section === */
+.search-section {
+  margin-bottom: 15px;
+}
+
+#search {
+  width: 100%;
+  padding: 8px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+/* === Task List === */
+#task-list {
+  list-style: none;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+#task-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f4f4f4;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+#task-list li.completed {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.delete-btn {
+  background: #ff4d4d;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.delete-btn:hover {
+  background: #ff1a1a;
+}
+
+/* === Dark Mode === */
+body.dark {
+  background: linear-gradient(135deg, #232526, #414345);
+}
+
+body.dark .container {
+  background: #2e2e2e;
+  color: #f1f1f1;
+}
+
+body.dark input,
+body.dark #search {
+  background: #444;
+  color: #fff;
+  border: 1px solid #666;
+}
+
+body.dark #task-list li {
+  background: #3c3c3c;
+}
+
+body.dark #mode-toggle {
+  background: #444;
+}
